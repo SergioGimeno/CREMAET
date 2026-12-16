@@ -1,0 +1,37 @@
+{
+  "title": "CREMAET — Code for Relativistic Magnetized Accretion: Equilibrium Tori",
+  "version": "1.1",
+  "upload_type": "software",
+  "license": "gpl-3.0-only",
+  "description": "<p>CREMAET constructs stationary, axisymmetric equilibrium models of magnetized accretion tori around Kerr black holes and black holes with scalar hair. It supports a purely toroidal magnetic field and constant or radially varying equatorial specific angular momentum, and exports fluid initial data for BHAC.</p><p>Miquel Llorens-Monteagudo substantially reduced the runtime of an earlier version of the code and introduced the Python package structure and launch interface still used by CREMAET.</p><p>Inês Rainho identified bugs in CREMAET and helped develop the module that exports initial data for BHAC.</p>",
+  "creators": [
+    {
+      "name": "Gimeno-Soler, Sergio",
+      "orcid": "0000-0002-5352-4882"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Llorens-Monteagudo, Miquel",
+      "orcid": "0000-0003-4984-2527",
+      "type": "Other"
+    },
+    {
+      "name": "Rainho, Inês",
+      "orcid": "0000-0003-4937-0638",
+      "type": "Other"
+    }
+  ],
+  "keywords": [
+    "accretion tori",
+    "black holes",
+    "relativistic magnetohydrodynamics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1103/PhysRevD.104.103008",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}
