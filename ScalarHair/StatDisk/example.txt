@@ -1,0 +1,5 @@
+From the directory containing StatDisk/:
+
+    python3 -m StatDisk 0
+
+The argument is log10 of the central gas-to-magnetic pressure ratio.

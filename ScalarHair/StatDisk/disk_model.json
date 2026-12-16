@@ -1,0 +1,11 @@
+{
+	"rho_c": 1.0,
+	"gamma": 1.333333333,
+	"q": 1.333333333,
+	"model_name": "",
+	"new_ang_mom_law_switch": true,
+	"new_r_int": -1.0,
+	"new_W_frac": 0.5,
+	"new_law_exponent": 0.25,
+	"new_sub_or_super_l0_lmb": 1
+}

@@ -1,0 +1,13 @@
+{
+    "plot_normalized": false,
+    "plot_perimeteral": false,
+    "plot_radial": true,
+    "compute_angular_momentum": true,
+    "interpolate": true,
+    "plot_standard_coordinates": true,
+    "kerr_metric": {
+        "mode": "auto",
+        "x_length": 251,
+        "theta_length": 30
+    }
+}

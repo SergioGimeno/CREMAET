@@ -1,0 +1,35 @@
+cff-version: "1.2.0"
+message: "If you use CREMAET, please cite the software version you used. For the equilibrium construction, please also cite Gimeno-Soler et al. (2021), listed below."
+type: software
+title: "CREMAET — Code for Relativistic Magnetized Accretion: Equilibrium Tori"
+version: "1.1"
+license: "GPL-3.0-only"
+authors:
+  - family-names: "Gimeno-Soler"
+    given-names: "Sergio"
+    orcid: "https://orcid.org/0000-0002-5352-4882"
+abstract: >-
+  CREMAET constructs stationary, axisymmetric equilibrium models of magnetized
+  accretion tori around Kerr black holes and black holes with scalar hair.
+  It supports a purely toroidal magnetic field and constant or radially varying
+  equatorial specific angular momentum, and exports fluid initial data for BHAC.
+keywords:
+  - accretion tori
+  - black holes
+  - relativistic magnetohydrodynamics
+references:
+  - type: article
+    title: "Magnetized accretion disks around Kerr black holes with scalar hair: Nonconstant angular momentum disks"
+    authors:
+      - family-names: "Gimeno-Soler"
+        given-names: "Sergio"
+      - family-names: "Font"
+        given-names: "José A."
+      - family-names: "Herdeiro"
+        given-names: "Carlos"
+      - family-names: "Radu"
+        given-names: "Eugen"
+    journal: "Physical Review D"
+    year: 2021
+    volume: 104
+    doi: "10.1103/PhysRevD.104.103008"
