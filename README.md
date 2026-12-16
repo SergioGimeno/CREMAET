@@ -1,5 +1,7 @@
 # CREMAET 1.1
 
+[![DOI (all versions): 10.5281/zenodo.25287715](https://zenodo.org/badge/DOI/10.5281/zenodo.25287715.svg)](https://doi.org/10.5281/zenodo.25287715 "CREMAET on Zenodo — all versions")
+
 **C**ode for **Re**lativistic **M**agnetized **A**ccretion: **E**quilibrium **T**ori. CREMAET computes stationary, axisymmetric, non-self-gravitating tori in Kerr spacetimes and numerical black-hole spacetimes with scalar hair. It supports a toroidal magnetic field and constant or variable specific angular momentum.
 
 ## Getting started
@@ -19,9 +21,9 @@ Each run saves its summaries under `StatDisk/Results/` and archives the inputs a
 
 ## How to cite CREMAET
 
-Please cite the **version of CREMAET you used**, including its version-specific Zenodo DOI. For version 1.1, the [software citation](CITATION.cff) is:
+The DOI badge above covers all releases. Please cite the **version of CREMAET you used**. For version 1.1, the [software citation](CITATION.cff) is:
 
-> S. Gimeno-Soler. *CREMAET — Code for Relativistic Magnetized Accretion: Equilibrium Tori*, version 1.1 [software].
+> Gimeno-Soler, S. (2026). *CREMAET — Code for Relativistic Magnetized Accretion: Equilibrium Tori* (Version 1.1) [Computer software]. Zenodo. <https://doi.org/10.5281/zenodo.25287716>
 
 For the equilibrium construction, please also cite [Gimeno-Soler et al. (2021), *Physical Review D* **104**, 103008](https://doi.org/10.1103/PhysRevD.104.103008).
 

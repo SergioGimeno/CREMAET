@@ -3,6 +3,9 @@ message: "If you use CREMAET, please cite the software version you used. For the
 type: software
 title: "CREMAET — Code for Relativistic Magnetized Accretion: Equilibrium Tori"
 version: "1.1"
+date-released: "2026-12-16"
+doi: "10.5281/zenodo.25287716"
+repository-code: "https://github.com/SergioGimeno/CREMAET"
 license: "GPL-3.0-only"
 authors:
   - family-names: "Gimeno-Soler"
